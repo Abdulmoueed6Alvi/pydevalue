@@ -1,0 +1,9 @@
+{
+  "name": "pydevalue-compat-tests",
+  "private": true,
+  "description": "Runs devalue (JavaScript) for the cross-language tests.",
+  "type": "module",
+  "dependencies": {
+    "devalue": "6.0.4"
+  }
+}
